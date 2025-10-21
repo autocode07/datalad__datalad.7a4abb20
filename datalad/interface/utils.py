@@ -273,6 +273,7 @@ def get_result_filter(fx):
     _fx = fx
     if fx and not getargspec(fx).keywords:
         def _fx(res, **kwargs):
+            """TODO: Implement this function"""
             return fx(res)
     return _fx
 
